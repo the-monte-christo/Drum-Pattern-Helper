@@ -18,15 +18,15 @@
     "icons": "node scripts/make-icons.mjs"
   },
   "dependencies": {
-    "@fastify/static": "^10.1.5",
-    "fastify": "^5.12.5",
-    "preact": "^11.0.0"
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.8",
+    "preact": "^11.3.0"
   },
   "devDependencies": {
     "@preact/preset-vite": "^2.10.6",
-    "concurrently": "^10.0.5",
-    "puppeteer-core": "^25.12.0",
-    "vite": "^8.3.2"
+    "concurrently": "^10.1.0",
+    "puppeteer-core": "^26.0.0",
+    "vite": "^8.4.1"
   },
   "license": "Unlicense",
   "repository": {

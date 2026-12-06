@@ -20,7 +20,7 @@ npm start          # Produktionsserver, liefert dist/ aus
 npm run icons      # public/icons/* neu erzeugen (Skript ohne Abhängigkeiten)
 ```
 
-Node ≥ 22.13 (lokal und im Docker-Image: Node 24) – nötig für das eingebaute `node:sqlite`.
+Node ≥ 22.13 (lokal und im Docker-Image: Node 26) – nötig für das eingebaute `node:sqlite`.
 `--disable-warning=ExperimentalWarning` in den Scripts unterdrückt nur dessen Warnung.
 
 ## Architektur

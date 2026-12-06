@@ -54,7 +54,7 @@ scripts/              Icon-Generator, Browser-E2E-Test
 
 ## Entwicklung
 
-Voraussetzung: Node.js ≥ 22.13 (empfohlen: 24 LTS).
+Voraussetzung: Node.js ≥ 22.13 (empfohlen: 26 LTS).
 
 ```bash
 npm install
